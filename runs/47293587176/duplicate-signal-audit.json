@@ -1,0 +1,81 @@
+{
+  "input_generated_at": "2026-12-04T08:00:41.811738+00:00",
+  "input_record_count": 64,
+  "limitations": [
+    "A duplicate signal is not proof of malicious intent, infringement, or claim truth.",
+    "The audit uses source metadata only; it does not fetch README files, git blobs, trees, or source code.",
+    "No record is deleted, rejected, executed, or automatically promoted by this audit.",
+    "Content-clone detection requires separately captured and reviewable source evidence."
+  ],
+  "result_class": "REVIEW_SIGNAL_ONLY",
+  "schema_version": "scout-duplicate-signal-audit/v1",
+  "scope": "public metadata only; no source fetching or code execution",
+  "signals": [
+    {
+      "classification": "REVIEW_SIGNAL_ONLY",
+      "description": "Two or more records share the same normalized long description; a reviewer should decide whether it is generic or copied.",
+      "normalized_key_sha256": "d9605242fc9b85a24cfacd954170aeeaed4aae61a37168f401412abb79cfba36",
+      "record_count": 2,
+      "records": [
+        {
+          "query": "agent memory benchmark verification",
+          "record_index": 12,
+          "source_type": "github_repository",
+          "title": "travisim/awesome-self-improving-agents",
+          "url": "https://github.com/travisim/awesome-self-improving-agents"
+        },
+        {
+          "query": "agent memory benchmark verification",
+          "record_index": 14,
+          "source_type": "github_repository",
+          "title": "shreyanshpekal2008-code/awesome-self-improving-agents",
+          "url": "https://github.com/shreyanshpekal2008-code/awesome-self-improving-agents"
+        }
+      ],
+      "signal_id": "2d67905d254dfc67",
+      "signal_type": "identical_long_description"
+    },
+    {
+      "classification": "REVIEW_SIGNAL_ONLY",
+      "description": "Different GitHub owners use the same repository slug and identical normalized long descriptions.",
+      "distinct_owners": [
+        "shreyanshpekal2008-code",
+        "travisim"
+      ],
+      "record_count": 2,
+      "records": [
+        {
+          "query": "agent memory benchmark verification",
+          "record_index": 12,
+          "source_type": "github_repository",
+          "title": "travisim/awesome-self-improving-agents",
+          "url": "https://github.com/travisim/awesome-self-improving-agents"
+        },
+        {
+          "query": "agent memory benchmark verification",
+          "record_index": 14,
+          "source_type": "github_repository",
+          "title": "shreyanshpekal2008-code/awesome-self-improving-agents",
+          "url": "https://github.com/shreyanshpekal2008-code/awesome-self-improving-agents"
+        }
+      ],
+      "repository_slug": "awesome-self-improving-agents",
+      "signal_id": "70f426b75c21bc7a",
+      "signal_type": "same_github_slug_and_long_description"
+    }
+  ],
+  "summary": {
+    "canonical_url_duplicate_groups": 0,
+    "exact_url_duplicate_groups": 0,
+    "identical_long_description_groups": 1,
+    "normalized_title_duplicate_groups": 0,
+    "records_scanned": 64,
+    "same_github_slug_and_long_description_groups": 1,
+    "signal_group_count": 2,
+    "signal_groups_by_type": {
+      "identical_long_description": 1,
+      "same_github_slug_and_long_description": 1
+    },
+    "unique_records_in_signal_groups": 2
+  }
+}
