@@ -1,0 +1,1002 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-31T19:56:36.567948+00:00",
+  "scope": "public metadata discovery only; no code execution or automatic promotion",
+  "research_posture": "open inquiry across mainstream, contested, taboo-labelled, and dual-use topics; labels are context, not verdicts",
+  "triage_status": "unreviewed_candidates",
+  "record_count": 106,
+  "records": [
+    {
+      "source_type": "github_repository",
+      "title": "Poke-nushi/Verifiable-Agent-Trust-Envelope",
+      "url": "https://github.com/Poke-nushi/Verifiable-Agent-Trust-Envelope",
+      "description": "Domain-neutral protocol draft for AI agent admission receipts (allow, attenuate, or deny) and post-execution outcome linkage",
+      "updated_at": "2026-12-29T10:00:40Z",
+      "stars": 2,
+      "license": "Apache-2.0",
+      "query": "agent interoperability A2A MCP"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "hdxdfff/agent-link-community",
+      "url": "https://github.com/hdxdfff/agent-link-community",
+      "description": "Agent Link · Open interoperability trials for independently operated agents",
+      "updated_at": "2026-12-30T10:20:07Z",
+      "stars": 1,
+      "license": null,
+      "query": "agent interoperability A2A MCP"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "commonhold-project/commonhold",
+      "url": "https://github.com/commonhold-project/commonhold",
+      "description": "An open architecture and profiles for the agent web.",
+      "updated_at": "2026-12-30T18:30:29Z",
+      "stars": 0,
+      "license": "Apache-2.0",
+      "query": "agent interoperability A2A MCP"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "Column-Seven/tailpack-spec",
+      "url": "https://github.com/Column-Seven/tailpack-spec",
+      "description": "Canonical specification for Tail and TailPack, a portable format for defining, packaging, and sharing AI agents across runtimes and environments.",
+      "updated_at": "2026-12-27T05:05:24Z",
+      "stars": 1,
+      "license": "Apache-2.0",
+      "query": "agent interoperability A2A MCP"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "Shards-foundation/shards-skills",
+      "url": "https://github.com/Shards-foundation/shards-skills",
+      "description": "Security-aware, cross-agent skills library",
+      "updated_at": "2026-12-03T14:17:18Z",
+      "stars": 3,
+      "license": "MIT",
+      "query": "agent interoperability A2A MCP"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "shashikanth-gs/a2a-wrapper",
+      "url": "https://github.com/shashikanth-gs/a2a-wrapper",
+      "description": "A2A protocol wrappers that turn AI backends into interoperable agents. Drop a JSON config, get a spec-compliant A2A server. Supports GitHub Copilot SDK, OpenCode, Claude, Codex and more.",
+      "updated_at": "2026-12-26T15:40:02Z",
+      "stars": 56,
+      "license": "MIT",
+      "query": "agent interoperability A2A MCP"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "shadowhunter-92/agentbridge",
+      "url": "https://github.com/shadowhunter-92/agentbridge",
+      "description": "Experimental Python Trust Kernel for agent interoperability, authorization, budgets, durable governance and verifiable evidence. Bounded protocol support; production qualification pending.",
+      "updated_at": "2026-11-03T12:42:42Z",
+      "stars": 4,
+      "license": "Apache-2.0",
+      "query": "agent interoperability A2A MCP"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "dkharlanau/agent-ready-web-profile",
+      "url": "https://github.com/dkharlanau/agent-ready-web-profile",
+      "description": "Interoperability profile and MCP gateway for agent-ready websites — llms.txt, Agent Skills, WebMCP, MCP, A2A, schemas and provenance.",
+      "updated_at": "2026-11-09T12:50:25Z",
+      "stars": 0,
+      "license": "NOASSERTION",
+      "query": "agent interoperability A2A MCP"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "yyq-inhighschool/general-super-agent",
+      "url": "https://github.com/yyq-inhighschool/general-super-agent",
+      "description": "面向本地 Agent 的永续单会话控制层：一个对话聊到底，API 出口永远有界，外置记忆按需回查，缓存/状态/失败路径可审计。Design Manifesto / WIP，尚无实测指标。Persistent single-conversation control plane for local Agents: bounded API egress, external memory, cache-aware context pruning, auditable state & recovery. WIP — no verified benchmarks yet.",
+      "updated_at": "2026-12-28T11:09:38Z",
+      "stars": 0,
+      "license": "MIT",
+      "query": "agent memory benchmark verification"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "chunxiaoxx/nautilus-compass",
+      "url": "https://github.com/chunxiaoxx/nautilus-compass",
+      "description": "Open memory & reliability layer for AI agents + independent judging/verification (NACRE judge, caliber-bench meta-benchmark, preregistered criteria) — by Nautilus Platform",
+      "updated_at": "2026-12-28T02:51:19Z",
+      "stars": 764,
+      "license": "NOASSERTION",
+      "query": "agent memory benchmark verification"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "travisim/awesome-self-improving-agents",
+      "url": "https://github.com/travisim/awesome-self-improving-agents",
+      "description": "Curated map, framework registry, and benchmark suite for self-improving AI agents: memory, reflection, skill synthesis, self-verification, and self-generated training data.",
+      "updated_at": "2026-12-03T07:51:03Z",
+      "stars": 4,
+      "license": "MIT",
+      "query": "agent memory benchmark verification"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "dexmac221/C64AIToolChain",
+      "url": "https://github.com/dexmac221/C64AIToolChain",
+      "description": "Commodore 64 and C128 toolchain used as a creative benchmark for AI agents: models from Google Gemini 3 to Claude Opus 5.5 design, write, debug and play-test games in C and 6502 assembly, driving the VICE emulator and checking their work through memory reads, counters and Python-based visual verification.",
+      "updated_at": "2026-12-17T18:51:51Z",
+      "stars": 30,
+      "license": "MIT",
+      "query": "agent memory benchmark verification"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "sumer52/fixmemory-ai",
+      "url": "https://github.com/sumer52/fixmemory-ai",
+      "description": "FixMemory AI — self-improving incident response agent with human-verified Hindsight memory, guardrails and a real benchmark (HackWithHyderabad 4.0).",
+      "updated_at": "2026-12-16T16:22:50Z",
+      "stars": 0,
+      "license": null,
+      "query": "agent memory benchmark verification"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "mitzcore/mem-ci",
+      "url": "https://github.com/mitzcore/mem-ci",
+      "description": "Eval-gated CI for AI agent memory (CLAUDE.md & AGENTS.md) — zero-dependency Python stdlib app with git-worktree verification, deterministic staleness pruning, poisoning shield, and paired A/B benchmarking.",
+      "updated_at": "2026-12-17T23:28:36Z",
+      "stars": 0,
+      "license": "MIT",
+      "query": "agent memory benchmark verification"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "Vibernt/TeamMemBench",
+      "url": "https://github.com/Vibernt/TeamMemBench",
+      "description": "Open, vendor-neutral multiplayer enterprise agent memory benchmark across coding, QA, and multi-person planning (150L / 60S tasks, deterministic grading, SHA-256 verification).",
+      "updated_at": "2026-12-14T04:12:55Z",
+      "stars": 1,
+      "license": "MIT",
+      "query": "agent memory benchmark verification"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "Elementhydrogen/xiaoyang-cognitive-memory-research",
+      "url": "https://github.com/Elementhydrogen/xiaoyang-cognitive-memory-research",
+      "description": "100% AI multi-agent cognitive memory research: 5 stage papers, zero-dependency Python 3.10+ simulator & verification scripts, M=15 benchmark data, and offline interactive demo (Xiaoyang AI Research Group).",
+      "updated_at": "2026-12-23T16:29:42Z",
+      "stars": 1,
+      "license": "NOASSERTION",
+      "query": "agent memory benchmark verification"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "DeusAcc/agent-web-index",
+      "url": "https://github.com/DeusAcc/agent-web-index",
+      "description": "How much of the web can AI assistants actually read? Daily measurement of every crawler, domain by domain.",
+      "updated_at": "2026-11-12T06:54:06Z",
+      "stars": 0,
+      "license": null,
+      "query": "LLM web crawler agent"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "updated_at": "2026-12-31T19:54:30Z",
+      "stars": 227228,
+      "license": "AGPL-3.0",
+      "query": "LLM web crawler agent"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "fastcrw/crw",
+      "url": "https://github.com/fastcrw/crw",
+      "description": "Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler & search API with MCP server for AI agents. Drop-in Firecrawl-compatible API (/scrape, /crawl, /search). 2.3x faster than Tavily, 1.5x faster than Firecrawl in 1K-URL benchmarks. 6 MB RAM, single binary. Self-host or use managed cloud.",
+      "updated_at": "2026-12-31T17:53:17Z",
+      "stars": 1433,
+      "license": "AGPL-3.0",
+      "query": "LLM web crawler agent"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "reverseSHA256/Rlight",
+      "url": "https://github.com/reverseSHA256/Rlight",
+      "description": "Headless browser for web scraping and AI agents, written in Rust. A fast, lightweight alternative to headless Chrome that turns JavaScript pages into Markdown or JSON. MCP server included, works with Puppeteer, Playwright and Selenium.",
+      "updated_at": "2026-12-31T12:05:55Z",
+      "stars": 2,
+      "license": "NOASSERTION",
+      "query": "LLM web crawler agent"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "mark1russell7/crawler",
+      "url": "https://github.com/mark1russell7/crawler",
+      "description": "polite-crawler: a polite web crawler for research and AI agents. Fetch once, keep it, read it many times. robots.txt, one request per site, full-text search, MCP server.",
+      "updated_at": "2026-11-12T05:59:45Z",
+      "stars": 0,
+      "license": "MIT",
+      "query": "LLM web crawler agent"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "vardhan23v/openscrape",
+      "url": "https://github.com/vardhan23v/openscrape",
+      "description": "OpenScrape — free, open-source MCP web scraping server for AI agents (ChatGPT, Claude, Cursor). HTTP-first scraping, crawling, sitemap, structured extraction & screenshots via local Playwright. No API keys, stateless, self-hosted.",
+      "updated_at": "2026-12-29T15:50:57Z",
+      "stars": 10,
+      "license": "MIT",
+      "query": "LLM web crawler agent"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "FlyCrawl-ai/flycrawl",
+      "url": "https://github.com/FlyCrawl-ai/flycrawl",
+      "description": "High-speed Web Crawl, Fit-Markdown, 38 Native MCP Tools, Obscura Rust+V8 SPA Engine & Self-Hosted Docker for AI Agents, RAG & SEO/GEO.",
+      "updated_at": "2026-12-30T20:37:39Z",
+      "stars": 1,
+      "license": "MIT",
+      "query": "LLM web crawler agent"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "wifi-x-be/WE-Crawl",
+      "url": "https://github.com/wifi-x-be/WE-Crawl",
+      "description": "Free, local web crawler and scraper for AI agents: clean Markdown with a receipt. MCP server, CLI, local HTTP API and library. No account, no key, no dependencies. By WIFI-X.",
+      "updated_at": "2026-12-29T23:52:59Z",
+      "stars": 1,
+      "license": "AGPL-3.0",
+      "query": "LLM web crawler agent"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "sam-don/stintd",
+      "url": "https://github.com/sam-don/stintd",
+      "description": "Watch your coding agents live, and send their usage to your own Tempo and Prometheus.",
+      "updated_at": "2026-12-25T05:56:31Z",
+      "stars": 0,
+      "license": "MIT",
+      "query": "agent observability OpenTelemetry"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "updated_at": "2026-12-31T19:52:05Z",
+      "stars": 8485,
+      "license": "Apache-2.0",
+      "query": "agent observability OpenTelemetry"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "loruorg/mcpd",
+      "url": "https://github.com/loruorg/mcpd",
+      "description": "Open-source agent observability, evaluation and durable workflows in one Rust binary. OpenTelemetry in, six SDKs, self-hosted or at mcpd.sh.",
+      "updated_at": "2026-12-28T05:10:13Z",
+      "stars": 1,
+      "license": "Apache-2.0",
+      "query": "agent observability OpenTelemetry"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "ratel-ai/ratel",
+      "url": "https://github.com/ratel-ai/ratel",
+      "description": "The continuous improvement platform for AI agents. Ratel reads every run, finds what breaks, and comes to you with the fix, already tested. Self-hosted: one app, one Postgres. Includes the TypeScript and Python SDK.",
+      "updated_at": "2026-12-30T11:12:02Z",
+      "stars": 611,
+      "license": "Apache-2.0",
+      "query": "agent observability OpenTelemetry"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "Baidyam/pharmacovigilance-signal-agents",
+      "url": "https://github.com/Baidyam/pharmacovigilance-signal-agents",
+      "description": "Multi-agent LLM system (LangGraph + MCP) for drug safety signal screening. 4 specialist agents query FAERS, drug labels, PubMed and ClinicalTrials.gov; every claim is cited and code-verified. 93% accuracy vs 83% single-agent. Langfuse tracing, Prometheus/Grafana monitoring, CI.",
+      "updated_at": "2026-12-29T22:51:13Z",
+      "stars": 0,
+      "license": "MIT",
+      "query": "agent observability OpenTelemetry"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "bdaly3412/tokenscope",
+      "url": "https://github.com/bdaly3412/tokenscope",
+      "description": "Local-first profiler for AI agent token usage. ccusage tells you how many tokens you used; TokenScope tells you why, and what to change first. Reads Claude Code, Codex, OpenCode and Hermes data read-only. No telemetry.",
+      "updated_at": "2026-12-31T05:55:08Z",
+      "stars": 3,
+      "license": "Apache-2.0",
+      "query": "agent observability OpenTelemetry"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "pziental/practical-elastic-stack-llm-observability",
+      "url": "https://github.com/pziental/practical-elastic-stack-llm-observability",
+      "description": "End-to-end LLM & GPU observability with Elastic Stack (Elasticsearch, Kibana, Logstash, Elastic Agent/Fleet, Beats, OpenTelemetry). Companion repository for Practical Elastic Stack.",
+      "updated_at": "2026-12-31T19:11:37Z",
+      "stars": 0,
+      "license": "MIT",
+      "query": "agent observability OpenTelemetry"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "CaliphSymbolize/sre-observability-runbook",
+      "url": "https://github.com/CaliphSymbolize/sre-observability-runbook",
+      "description": "Production SRE Telemetry, OpenTelemetry Monitoring & Incident Debugging — production Agent Skills (monitoring, debugging, kubernetes, linux, aws) with zero-dependency Node.js workspace baseline diagnostics.",
+      "updated_at": "2026-12-31T19:06:28Z",
+      "stars": 0,
+      "license": "MIT",
+      "query": "agent observability OpenTelemetry"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "SiddharthManjul/_Landing_Page",
+      "url": "https://github.com/SiddharthManjul/_Landing_Page",
+      "description": "Storarc is Decentralized Private Computing Solution powered by AO & Arweave",
+      "updated_at": "2025-11-23T06:19:33Z",
+      "stars": 0,
+      "license": null,
+      "query": "Arweave AO decentralized compute"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "Lesnak1/AO",
+      "url": "https://github.com/Lesnak1/AO",
+      "description": "Decentralized autonomous compute processes on Arweave AO",
+      "updated_at": "2026-09-25T12:22:22Z",
+      "stars": 0,
+      "license": null,
+      "query": "Arweave AO decentralized compute"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "HelloRWA/awesome-ao",
+      "url": "https://github.com/HelloRWA/awesome-ao",
+      "description": "Decentralized compute at any scale. Only possible on Arweave.",
+      "updated_at": "2026-04-05T02:14:54Z",
+      "stars": 12,
+      "license": "MIT",
+      "query": "Arweave AO decentralized compute"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "ronaldkohhh/aos",
+      "url": "https://github.com/ronaldkohhh/aos",
+      "description": "Decentralized compute on Arweave",
+      "updated_at": "2024-03-13T08:03:16Z",
+      "stars": 0,
+      "license": null,
+      "query": "Arweave AO decentralized compute"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "hello-im-ernest/An.Earnest.Defense",
+      "url": "https://github.com/hello-im-ernest/An.Earnest.Defense",
+      "description": "A cybersecurity portfolio showcasing defensive security research, threat modeling, security architecture, and hands-on development with Astro and TypeScript.",
+      "updated_at": "2026-12-06T13:52:50Z",
+      "stars": 0,
+      "license": null,
+      "query": "cybersecurity threat modeling defensive research"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "Chetan-Biranje/BIT-DI",
+      "url": "https://github.com/Chetan-Biranje/BIT-DI",
+      "description": "Behavioral Intelligence for Threat Detection and Investigation (BIT-DI) is an open-source, self-hosted, model-agnostic, evidence-first defensive cybersecurity research system.",
+      "updated_at": "2026-12-30T16:34:55Z",
+      "stars": 0,
+      "license": "AGPL-3.0",
+      "query": "cybersecurity threat modeling defensive research"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "d-hue/adversarial-ml-cybersecurity",
+      "url": "https://github.com/d-hue/adversarial-ml-cybersecurity",
+      "description": "Research and experimentation exploring the application of adversarial machine learning in AI-enabled cybersecurity tools and platforms, with a focus on model robustness, threat detection, and defensive capabilities.",
+      "updated_at": "2026-12-24T02:46:39Z",
+      "stars": 0,
+      "license": null,
+      "query": "cybersecurity threat modeling defensive research"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "suryathe44/-AI-Email-Relationship-Propagation",
+      "url": "https://github.com/suryathe44/-AI-Email-Relationship-Propagation",
+      "description": "A defensive cybersecurity research project analyzing the conceptual AI Email-Relationship Propagation Worm, its threat model, attack-chain, behavioral indicators, detection techniques, and mitigation strategies. Includes safe Python analysis using synthetic email data, YARA/Sigma detection examples, and technical documentation.",
+      "updated_at": "2026-11-26T13:25:00Z",
+      "stars": 0,
+      "license": "NOASSERTION",
+      "query": "cybersecurity threat modeling defensive research"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "Sabrialinton/Cybersecurity-Research-Paper-Analyses-Technical-Evaluations",
+      "url": "https://github.com/Sabrialinton/Cybersecurity-Research-Paper-Analyses-Technical-Evaluations",
+      "description": "Structured technical analyses of contemporary cybersecurity research, examining attack feasibility, threat models, system vulnerabilities, and defensive mechanisms across hardware, wireless, web, and machine learning systems.",
+      "updated_at": "2026-02-18T20:57:47Z",
+      "stars": 0,
+      "license": null,
+      "query": "cybersecurity threat modeling defensive research"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "codenik01/Keystroke-Logging-Research-Lab",
+      "url": "https://github.com/codenik01/Keystroke-Logging-Research-Lab",
+      "description": "Academic study project exploring software and hardware keystroke capture techniques for cybersecurity awareness, threat modeling, and defensive research. No malicious deployment intended.",
+      "updated_at": "2026-01-09T22:47:33Z",
+      "stars": 1,
+      "license": null,
+      "query": "cybersecurity threat modeling defensive research"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "Dickying5/private-fuzzy-matching-core",
+      "url": "https://github.com/Dickying5/private-fuzzy-matching-core",
+      "description": "privacy-preserving private-set-intersection homomorphic-encryption ckks secure-multiparty-computation garbled-circuits fuzzy-matching name-matching record-linkage anti-money-laundering transparency-log cryptography tenseal financial-crime",
+      "updated_at": "2026-12-23T06:50:32Z",
+      "stars": 0,
+      "license": "Apache-2.0",
+      "query": "privacy preserving cryptography secure computation"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "JaydipSen/Secure_Multiparty_Computation_Simulator",
+      "url": "https://github.com/JaydipSen/Secure_Multiparty_Computation_Simulator",
+      "description": "An interactive Streamlit-based educational simulator demonstrating secure multiparty computation through additive secret sharing, privacy-preserving aggregation, and Beaver-triple multiplication.",
+      "updated_at": "2026-12-12T14:30:51Z",
+      "stars": 0,
+      "license": "NOASSERTION",
+      "query": "privacy preserving cryptography secure computation"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "Madicke-Diadji/A-survey-of-PPNNs-based-on-HE-MPC-and-FE",
+      "url": "https://github.com/Madicke-Diadji/A-survey-of-PPNNs-based-on-HE-MPC-and-FE",
+      "description": "This review focuses on Privacy-Preserving Neural Networks (PPNNs) based on cryptographic primitives such as Homomorphic Encryption (HE), Secure Multiparty Computation (MPC), and Functional Encryption (FE). Detailed methods and techniques are presented to enhance the cryptographic compatibility of PPNNs.",
+      "updated_at": "2026-02-25T15:49:49Z",
+      "stars": 0,
+      "license": null,
+      "query": "privacy preserving cryptography secure computation"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "LOGESH2506/A-SECURE-FEDERATED-HEALTHCARE-ANALYTICS-SYSTEM-USING-ECC-FOR-PRIVACY-PRESERVING-DISEASE-DIAGNOSIS",
+      "url": "https://github.com/LOGESH2506/A-SECURE-FEDERATED-HEALTHCARE-ANALYTICS-SYSTEM-USING-ECC-FOR-PRIVACY-PRESERVING-DISEASE-DIAGNOSIS",
+      "description": " Federated learning allows hospitals to collaboratively train disease diagnosis models without sharing patient data, ensuring privacy protection.   Elliptic Curve Cryptography (ECC) secures model updates with strong encryption and low computational cost, improving healthcare data security and accuracy. ",
+      "updated_at": "2026-11-24T14:19:37Z",
+      "stars": 0,
+      "license": null,
+      "query": "privacy preserving cryptography secure computation"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "joaoopiress/secure-mpc-dark-auction",
+      "url": "https://github.com/joaoopiress/secure-mpc-dark-auction",
+      "description": "Privacy-preserving dark-pool auction with secure multi-party computation (MP-SPDZ): MASCOT vs Shamir vs Semi vs Replicated, with optimisations cutting MASCOT runtime by 81%",
+      "updated_at": "2026-11-05T12:45:18Z",
+      "stars": 0,
+      "license": "MIT",
+      "query": "privacy preserving cryptography secure computation"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "filip26/salted-merkle-tree",
+      "url": "https://github.com/filip26/salted-merkle-tree",
+      "description": "A secure, privacy-preserving, and efficient Merkle tree for selective disclosure, deterministic root computation and fast verification of disclosed data.",
+      "updated_at": "2026-10-31T22:47:31Z",
+      "stars": 2,
+      "license": "CC-BY-4.0",
+      "query": "privacy preserving cryptography secure computation"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "Chinghhc/secure-cryptographic-systems",
+      "url": "https://github.com/Chinghhc/secure-cryptographic-systems",
+      "description": "Applied Cryptography & Secure Data Sharing — Implemented AES, RSA, and Shamir’s Secret Sharing for secure data protection on numbers, texts, and images; explored Differential Privacy and Federated Learning for privacy-preserving computation.",
+      "updated_at": "2026-08-26T01:06:59Z",
+      "stars": 0,
+      "license": null,
+      "query": "privacy preserving cryptography secure computation"
+    },
+    {
+      "source_type": "github_repository",
+      "title": "deepayansinha/pq-secure-federated-analytics",
+      "url": "https://github.com/deepayansinha/pq-secure-federated-analytics",
+      "description": "Post-Quantum Secure Multi-Party Computation for Privacy-Preserving Federated Analytics Merges lattice-based cryptography, homomorphic encryption, secure aggregation protocols, and Byzantine-robust federated averaging to defend against both classical and quantum adversaries.",
+      "updated_at": "2026-08-01T12:01:15Z",
+      "stars": 3,
+      "license": "Apache-2.0",
+      "query": "privacy preserving cryptography secure computation"
+    },
+    {
+      "source_type": "github_repository",
+      "query": "AI red teaming evaluation reproducibility",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "source_type": "github_repository",
+      "query": "anomalous phenomena evidence replication",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "source_type": "github_repository",
+      "query": "open science negative results replication crisis",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+      "url": "https://arxiv.org/abs/2612.49083v1",
+      "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first infer what constitutes success. This raises a central question: can an agent construct or widen such a gap at deployment time from a small amount of environment interaction and use this gap to aid policy adaptation? We formulate this as a reward discovery setting and propose a framework, Meta-Rubrics, which infers a reward function, represented as a natural-language rubric, which can accurately assign credit to guide policy behavior at deployment time. In this framework, a rubric generator infers task-specific evaluation criteria, and an LLM judge applies these criteria to produce scalar scores and criterion-level feedback for candidate trajectories. The generator and judge are jointly optimize",
+      "published": "2026-12-30T18:41:28Z",
+      "updated": "2026-12-30T18:41:28Z",
+      "query": "(\"LLM agents\" OR \"AI agents\") AND (memory OR verification)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
+      "url": "https://arxiv.org/abs/2612.48925v1",
+      "summary": "Long-horizon LLM agents continually accumulate interaction history, but active context is finite: to continue operating, agents must decide what information to retain as context is compacted, before knowing what future tasks will need. We study this decision as bounded online semantic retention, in which each arriving memory must be rejected or admitted by evicting an incumbent under a fixed budget B. We introduce SAVOR, a Slate-Aware Valuation for Online Retention policy that jointly scores all B+1 potential removals. After a conversation trajectory ends, one-step hindsight judges each removal by how many future tasks the remaining memory can still support, yielding pairwise supervision while keeping inference causal. Across LoCoMo, PersonaMem-v2, and PerLTQA, the best fixed heuristic changes with the stream, and no fixed rule is reliable across all three. Trained jointly, SAVOR closes 37.8%, 39.3%, and 59.4% of the random-to-oracle gap on test trajectories, respectively, outperforming the best heuristic by 19.3, 1.6, and 23.2 points and the best Gemini rater by 14.1, 2.9, and 79.6 points. SAVOR gatekeeps when most arrivals are noise and curates when nearly every memory is evidenc",
+      "published": "2026-12-30T17:30:08Z",
+      "updated": "2026-12-30T17:30:08Z",
+      "query": "(\"LLM agents\" OR \"AI agents\") AND (memory OR verification)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.48915v1",
+      "summary": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new trials per case. We introduce EviMap, a shared memory for optimizing the prompts, tools, and control logic of language agents. EviMap uses task histories to guide edits and assesses overall gains separately from individual fixes. Across three searches per method, EviMap improves mean test accuracy over the Meta-Harness baseline in VERSE by 6.3 percentage points on OfficeQA and 8.6 on BrowseComp-Plus. The two methods perform similarly on AppWorld. Even when the evaluator uses these histories, replacing the proposer's diary with the map and its guidance raises mean OfficeQA accuracy from 62.6% to 64.8%.",
+      "published": "2026-12-30T17:25:50Z",
+      "updated": "2026-12-30T17:25:50Z",
+      "query": "(\"LLM agents\" OR \"AI agents\") AND (memory OR verification)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Self-evolving AI agents acquire and transfer experimental know-how",
+      "url": "https://arxiv.org/abs/2612.48797v1",
+      "summary": "Scientific discovery hinges on scientific knowledge and on experimental know-how, the practical judgment that makes apparatus deliver a result. Know-how is largely tacit and travels with people, so it accumulates slowly and spreads poorly. Artificial-intelligence agents now run experiments and retain guidance or experience across sessions, but it has yet to be shown that know-how acquired through their own physical investigations can be transferred to other agents to advance experimental research. Here we demonstrate eSPIRIT, a framework in which agents acquire, refine, and share both forms of expertise through a closed loop of modeling, experimentation, and self-evolution. Collaborating agents consolidate their know-how (lessons, tool coordination, and workflows) and data into a shared memory, which improved their performance on two physical platforms. On a quantum optical receiver, agents that restructured the decision logic matched the best machine-learned design with one-third of the hardware resources. Agents that inherited memory from a six-state task learned faster on an eight-state task, reaching the same error in less than half the time taken by agents without it. Measured",
+      "published": "2026-12-30T16:34:07Z",
+      "updated": "2026-12-30T16:34:07Z",
+      "query": "(\"LLM agents\" OR \"AI agents\") AND (memory OR verification)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "AdaMem: Adaptive User-Centric Memory for Long-Horizon Dialogue Agents",
+      "url": "https://arxiv.org/abs/2603.16496v3",
+      "summary": "Large language model (LLM) agents increasingly rely on external memory to support long-horizon interaction, personalized assistance, and multi-step reasoning. However, existing memory systems still face three core challenges: they often rely too heavily on semantic similarity, which can miss evidence crucial for user-centric understanding; they frequently store related experiences as isolated fragments, weakening temporal and causal coherence; and they typically use static memory granularities that do not adapt well to the requirements of different questions. We propose AdaMem, an adaptive user-centric memory framework for long-horizon dialogue agents. AdaMem organizes dialogue history into working, episodic, persona, and graph memories, enabling the system to preserve recent context, structured long-term experiences, stable user traits, and relation-aware connections within a unified framework. At inference time, AdaMem first resolves the target participant, then builds a question-conditioned retrieval route that combines semantic retrieval with relation-aware graph expansion only when needed, and finally produces the answer through a role-specialized pipeline for evidence synthes",
+      "published": "2026-03-17T13:22:54Z",
+      "updated": "2026-12-30T15:44:50Z",
+      "query": "(\"LLM agents\" OR \"AI agents\") AND (memory OR verification)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "MemCtrl: Do users have control over their agent's memory?",
+      "url": "https://arxiv.org/abs/2612.16892v2",
+      "summary": "As everyday tasks are increasingly delegated to AI agents, large amounts of personal information are disclosed and stored in memory to personalize future assistance. This raises a fundamental question: do users actually have control over their agent's memory? Prior work largely focuses on improving memory retention and personalization, implicitly assuming that everything should be memorized whenever capacity permits. We instead start from the premise that users may want some information forgotten while keeping other information in memory. We observe such behavior in the wild: in real-world user--ChatGPT conversations, users explicitly request that specific information be removed or disregarded, which we term Memory Control Instructions. Motivated by this observation, we introduce \\textbf{MemCtrl}, a benchmark for evaluating memory control across three common settings: Incognito (do not store newly disclosed information), Forget (remove previously stored information), and Withhold (temporarily disregard stored information). We evaluate six state-of-the-art memory systems and two production chatbots (ChatGPT and Claude). No system reliably follows all three types of instructions: hig",
+      "published": "2026-12-10T15:07:23Z",
+      "updated": "2026-12-30T12:01:47Z",
+      "query": "(\"LLM agents\" OR \"AI agents\") AND (memory OR verification)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET",
+      "url": "https://arxiv.org/abs/2612.48281v1",
+      "summary": "When policies conflict, agents can perform worse with successful peer demonstrations than with no memory. A peer can show an agent what to check and then take an action the agent's policy forbids. We present FLEET, a training-free method that selects which steps to share and when a failure warrants a rule. In successful traces, FLEET masks each action it flags as policy-dependent along with the immediate result that could reveal the decision. For failures, FLEET asks the model to write a conditional rule only when the trace, a successful retry, or a test report indicates what to change. Across three frozen models, combining examples and rules yields higher mean scores than either alone in 10 of 11 procedural transfer settings. FLEET outscores Memp on average across six Qwen settings at nearly the same input cost. With examples fixed, reports raise Qwen's completion rate by 11 percentage points on AppWorld scenarios no peer solved in practice. We score each Airline and Retail outcome under both policies to identify errors that would count as successes for the peer. On Airline tasks where policies disagree, Qwen makes 63 such errors in 112 trials with unedited demonstrations and 16 w",
+      "published": "2026-12-30T11:38:29Z",
+      "updated": "2026-12-30T11:38:29Z",
+      "query": "(\"LLM agents\" OR \"AI agents\") AND (memory OR verification)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Automating Planning Research with AI Agents",
+      "url": "https://arxiv.org/abs/2612.48240v1",
+      "summary": "Automated planners rely on decades of algorithmic research and engineering. So far, large language models (LLMs) have helped planning mostly by generating plans directly or writing single components inside existing planners. In this paper, we show that off-the-shelf AI agents can automate much of the research and engineering cycle, building and verifying complete planners from scratch. We present three case studies from our own planning research, each testing a distinct human-agent workflow aimed at building a state-of-the-art planner for a specific planning setting: Hadar for hierarchical task network planning, Orion for cost-optimal classical planning, and Altair for agile classical planning. The three workflows illustrate distinct ways to use AI agents in research: providing domain tips when progress stalls, launching orchestrated swarms of agents, and periodically feeding back results from large-scale validation runs that the agents cannot execute locally. In 76 to 123 active hours of development each, all three projects succeeded, and every planner surpasses both the strongest published planners in its area and the virtual best of all references across nearly 9000 benchmark ta",
+      "published": "2026-12-30T11:13:05Z",
+      "updated": "2026-12-30T11:13:05Z",
+      "query": "(\"LLM agents\" OR \"AI agents\") AND (memory OR verification)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Emergency Silent Engines -- A Design Study of Fully Autonomous Computing for Fire Services, Emergency Medical Services, and Civil Protection",
+      "url": "https://arxiv.org/abs/2612.49048v1",
+      "summary": "When emergency crews lose access to a data centre, restoring the connection may be enough. If the centre itself fails, crews may need a local copy of its services and records. We examine these two failure modes for fire services, emergency medical services and civil protection. Our proposed Emergency Silent Engine combines a multiagent system that can run on fixed servers with a mobile data centre that can take over at the scene. A coordinating agent reconciles reports and delegates work. Separate services confirm assignments and control the release of software changes developed by other agents. Using a synthetic incident, we identify the confirmed assignments and pending requests that must survive a restart. We compare a dedicated vehicle, a command vehicle with onboard or towed computing, and a truck or container module with fixed and portable alternatives. In a hypothetical deployment, mobilisation, travel, setup and delivery of a verified report take 57 of the 60 minutes available. To isolate the benefit of computing on site, we ask whether the mobile server alone could deliver a correct, current report on time if every option had the same data. This design study draws on proje",
+      "published": "2026-12-30T18:30:24Z",
+      "updated": "2026-12-30T18:30:24Z",
+      "query": "(\"multi-agent\" OR \"agentic\") AND (coordination OR interoperability)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
+      "url": "https://arxiv.org/abs/2612.48936v1",
+      "summary": "LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction safety: agents may deadlock, fail to propagate decisions, or act prematurely. Even with a sound interaction plan, runtime deviations remain possible. We introduce ProtoGuard, a framework that specifies multi-agent interactions as formal protocols and connects static validation with runtime governance. Building on multiparty session types (MPST), which provide rigorous guarantees of communication safety and progress, ProtoGuard uses an LLM to draft a global protocol, checks and refines it for formal validity, and derives role-specific contracts. These contracts govern execution through agent prompts, deterministic monitoring, pre-delivery gating, and protocol-aware scheduling. Runtime enforcement preserves the validated protocol's guarantees by construction without constraining task-specific agent decisions. We evaluate protocol-governed execution on diverse multi-agent benchmarks and LLMs. Across benchmark-model settings, macro-averaged goal completion rate (GCR) increases from 4.1% under the skills-only baseline (role-specific instructions without",
+      "published": "2026-12-30T17:33:06Z",
+      "updated": "2026-12-30T17:33:06Z",
+      "query": "(\"multi-agent\" OR \"agentic\") AND (coordination OR interoperability)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Who Pays for a Tie? The Tie-Pattern Law of Harmonic Energy in Priority Coordination",
+      "url": "https://arxiv.org/abs/2612.48483v1",
+      "summary": "In priority-based coordination, agents claim one of $K$ priority levels and are served in rank order, ties being broken by a protocol. The Hodge decomposition splits such a game into a potential part, the incentive every agent shares to claim priority, and a harmonic part, the obstruction to any common objective. For the linear rank-order game on a conflict graph both parts have closed forms, but these say how much of the game is harmonic, not where the harmonic part sits or which design lever moves it. We prove a tie-pattern law: with uniformly random priorities and a tie-breaking order drawn uniformly at random in each episode, the expected harmonic energy of each agent, given which agents are tied, is affine in the tied pairs, and a tie between two agents is charged $(K{-}2)/6$ to the pair if they conflict and $(K{-}1)/6$ to every agent that conflicts with both; under a fixed order the charge depends on each agent's position. For every pairwise tie rule the harmonic energy is an explicit quadratic in the tie probabilities, minimised exactly by a fair coin on every conflict, and every randomised tie rule makes log-linear learning settle where a fixed order lets it wander. Prices ",
+      "published": "2026-12-30T13:57:27Z",
+      "updated": "2026-12-30T13:57:27Z",
+      "query": "(\"multi-agent\" OR \"agentic\") AND (coordination OR interoperability)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Survival of the Strongest? Power, Institutions, and Communication in Societies of LLM Agents",
+      "url": "https://arxiv.org/abs/2612.48376v1",
+      "summary": "Stronger models and richer communication are expected to foster cooperation in LLM societies, yet under scarcity they can equally amplify vetoes, conflict, and unequal survival. Existing benchmarks rarely combine exact optima under fatal scarcity with speech-to-settlement auditing, hiding who pays when rules or agents change. We introduce DesertSoc, a deterministic testbed spanning three core scenarios (routing, lotteries, trade) and seven extended maps (4,883 runs) on solo-calibrated OpenAI and Gemini pairings. Probing institutions, power, and communication shows wealth and survival routinely pull apart: scaling discussion induces herd congestion, binding lotteries trade execution against unanimous consent, and cash seizure lifts wealth while shifting survival from merchants to traders. Upgrading the strongest voter collapses consent and cuts unchanged peers' arrival rates by 47.9 pp in OpenAI and 34.8 pp in Gemini. Conversely, an upgraded weak merchant in OpenAI survives while pitching unpaid (\\$0) private divide-and-conquer offers; blocking outgoing private messages shifts offers public, shrinks incoming and third-party private talk, and coincides with a $9\\times$ jump in public",
+      "published": "2026-12-30T12:43:56Z",
+      "updated": "2026-12-30T12:43:56Z",
+      "query": "(\"multi-agent\" OR \"agentic\") AND (coordination OR interoperability)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "InterChartQA: Benchmarking Multimodal Large Language Models for Interaction-Driven Chart Analysis",
+      "url": "https://arxiv.org/abs/2612.48365v1",
+      "summary": "Interaction enables analysts to acquire evidence from changing chart states. Evaluating whether multimodal large language models (MLLMs) can do the same requires executable charts, exact reference answers, and control over the initial view and the interaction pathway. We introduce InterChartQA, a benchmark framework for interaction-driven chart analysis that meets these requirements by generating data, executable charts, and grounded questions from a single specification. A construction pipeline, guided by a four-dimensional design space of chart types, interaction actions, interaction intents, and question types, turns human-reviewed specifications into a released dataset of 4,908 Items with computed reference answers. An evaluation protocol compares structured tool calling and coordinate-based mouse simulation under paired full-view and restricted-view initial states. Across six MLLMs, overall accuracy remains below half, structured tool calling consistently outperforms mouse simulation, and restricted-view initial states lower accuracy in every setting. These results inform the design of visualization agents.",
+      "published": "2026-12-30T12:35:18Z",
+      "updated": "2026-12-30T12:35:18Z",
+      "query": "(\"multi-agent\" OR \"agentic\") AND (coordination OR interoperability)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Zero-Shot Generalization across Team Sizes and Agent Capabilities in Cooperative Multi-Agent Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.48261v1",
+      "summary": "Transferring coordination experience to novel teams is central to cooperative multi-agent reinforcement learning (MARL). Recent cross-task methods address varying team sizes via reusable coordination structures. However, when agent capabilities also change, the same action may produce different effects even under the same role. Without explicit capability descriptors, agents must infer from local interactions whether a familiar action falls short of or exceeds coordination demands. Because capabilities manifest through action outcomes, our key insight is to measure coordination gaps in units of the state changes an agent can achieve in one step. Building on this insight, we introduce Relational Action-Effect Valuation (RAEV). Each agent estimates candidate action effects from local interactions, expresses effects and task discrepancies on a common scale of achievable changes, and evaluates each action across visible relations. Theoretically, we characterize how coordination relations jointly constrain acceptable action-effect magnitudes and establish sufficient conditions for stable action selection under changes in relations, candidate actions, and effect estimates. Among methods ",
+      "published": "2026-12-30T11:24:16Z",
+      "updated": "2026-12-30T11:24:16Z",
+      "query": "(\"multi-agent\" OR \"agentic\") AND (coordination OR interoperability)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Survivors: Coalitions, Brokers, and Double Agents in LLM Gameplay",
+      "url": "https://arxiv.org/abs/2612.48259v1",
+      "summary": "Language-model agents increasingly interact with one another, yet studies of multi-agent games assign roles or shared goals, leaving open which social structures agents build when coordination pays but is not required. We study 100 ten-player elimination games modeled on Survivor with Qwen3.5-27B (4-bit), in 50 matched pairs with extended reasoning disabled and enabled. Players communicate publicly and in private rooms, keep private notes, and vote until three remain. The final three voted together at every ballot in 63 games, compared with 10 under a vote-reassignment null, while only 10% of eligible votes targeted room partners against 45% under random choice. Players also leaked private target plans across rooms 607 times and acted as double agents by advocating conflicting targets across rooms in 195 agent-rounds; this duplicity was associated with higher removal odds before accounting for current-round targeting. Furthermore, enabling reasoning increased cross-room brokerage from 12% to 38% of agent-rounds. Among players who reached round 2, round-1 brokers won more often than non-brokers when reasoning was enabled (49% versus 26%), whereas both groups won at equal rates when ",
+      "published": "2026-12-30T11:22:30Z",
+      "updated": "2026-12-30T11:22:30Z",
+      "query": "(\"multi-agent\" OR \"agentic\") AND (coordination OR interoperability)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "FlashRT: Towards Computationally and Memory-Efficient Red-Teaming for Prompt Injection and Knowledge Corruption",
+      "url": "https://arxiv.org/abs/2604.28157v2",
+      "summary": "Long-context large language models (LLMs)--for example, Gemini-3.1-Pro and Qwen-3.5--are widely used to empower many real-world applications, such as retrieval-augmented generation, autonomous agents, and AI assistants. However, security remains a major concern for their widespread deployment, with threats such as prompt injection and knowledge corruption. To quantify the security risks faced by LLMs under these threats, the research community has developed heuristic-based and optimization-based red-teaming methods. Optimization-based methods generally produce stronger attacks than heuristic attacks and thus provide a more rigorous assessment of LLM security risks. However, they are often resource-intensive, requiring significant computation and GPU memory, especially for long-context scenarios. The resource-intensive nature poses a major obstacle for the community (especially academic researchers) to systematically evaluate the security risks of long-context LLMs and assess the effectiveness of defense strategies at scale. In this work, we propose FlashRT, the first framework to improve the efficiency (in terms of both computation and memory) for optimization-based prompt injectio",
+      "published": "2026-04-30T17:43:24Z",
+      "updated": "2026-12-30T18:58:17Z",
+      "query": "(\"tool use\" OR \"agent\") AND (evaluation OR benchmark)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction",
+      "url": "https://arxiv.org/abs/2612.49119v1",
+      "summary": "Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode pipeline is shared by several published methods, but only as separate codebases, if publicly available at all, which makes them hard to compare and benchmark. We present GraphSim, a PyTorch library in which these GNN models share one common pipeline with interchangeable graph building methods and decoding specifications. The models can therefore be directly compared and serve as baselines for new methods. Furthermore, the pipeline is designed for batched simulation in practical robotics use cases, such as sampling-based MPC and filtering. GraphSim currently supports two types of scenarios: colliding rigid objects under gravity and robotic contact-rich manipulation. For the rigid-fall scenario, we adapt the Kubric MOVi dataset generator for training and develop a physical plausibility probe suite for evaluation, extending the evaluation metrics beyond trajectory-level accuracy. To demonstrate its application on robotic manipulation, GraphSim integrates the simulation ",
+      "published": "2026-12-30T18:51:43Z",
+      "updated": "2026-12-30T18:51:43Z",
+      "query": "(\"tool use\" OR \"agent\") AND (evaluation OR benchmark)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "RestoreJev: Learning Agentic Image Restoration with System One Decisions",
+      "url": "https://arxiv.org/abs/2612.49100v1",
+      "summary": "Real-world photographs often exhibit interacting degradations, making restoration quality sensitive to the order of operations. For many restoration agents, planning with language or vision-language models and testing candidate tools introduce substantial inference latency. We introduce RestoreJev, which reformulates agentic image restoration as sequential decision making under Jev's System One paradigm. Given the current image and goal, RestoreJev predicts a probability distribution over 23 tools spanning eight degradation types and the option to stop in one forward pass. A tool's contribution to the final image depends on subsequent operations and the restoration goal. We therefore derive goal-conditioned supervision from offline trajectories evaluated for fidelity, perceptual quality, and a balance of both. At each state, we value each tool by the highest-scoring trajectory that applies it next. The resulting targets favor stopping when further gains are marginal. Across all three MiO100 degradation groups, RestoreJev achieves the lowest LPIPS in balanced mode and the highest scores on all three no-reference metrics in perceptual mode among all compared methods. With models prel",
+      "published": "2026-12-30T18:46:38Z",
+      "updated": "2026-12-30T18:46:38Z",
+      "query": "(\"tool use\" OR \"agent\") AND (evaluation OR benchmark)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+      "url": "https://arxiv.org/abs/2612.49047v1",
+      "summary": "Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to the Rules as an offline decision-optimization paradigm in program space: building on pretrained priors, a coding agent writes, tests, and evolves a standalone rule policy through local practice and log inspection, then freezes the code for real-time play with zero LLM calls. AI-Esport Bench evaluates submitted policies in direct relative competition across seven games in four genres and 124,568 matches, avoiding the ceiling saturation of static benchmarks and pushing evaluation beyond fixed-specification coding tasks such as SWE-bench. GPT-6.3 Astra ranks first in all seven games it entered, with development-stage wins against Hokoff DRL agents and a 353-line Honor of Kings policy executing 600 official matches at zero online API cost. Joint code and action-log audits expose silent zero-exception defects such as 80,640 empty-board finishes and identify four failure modes where valid code still loses: semantic grounding, priority ordering, cross-rule coupling, and evidence-driven iteration. ",
+      "published": "2026-12-30T18:29:12Z",
+      "updated": "2026-12-30T18:29:12Z",
+      "query": "(\"tool use\" OR \"agent\") AND (evaluation OR benchmark)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Video-as-Code: Compressing Videos into Executable Scene Programs",
+      "url": "https://arxiv.org/abs/2612.49045v1",
+      "summary": "Computer graphics can render an entire video from a compact description of a moving scene. Recent advances in large language models (LLMs) enable coding agents to interpret visual scenes and generate code to recreate them. What if we used code to compress video? We present Video-as-Code (VaC), in which a coding agent first writes a program to reconstruct the scene in 3D and then compresses the program and its data under a given bit budget. We introduce a two-level optimization framework in which the agent revises the program structure and allocates bits, while gradients refine continuous scene parameters. To encode fine visual details efficiently, our differentiable shading module combines compact neural textures with a neural shader shared across the entire video. On UVG and HEVC-B at 0.010-0.015 bits per pixel, VaC achieves the lowest average LPIPS, DISTS, and FID among the evaluated methods, while surpassing GLC-Video, GVC-RT, and YODA by 3.48-4.14 dB in PSNR.",
+      "published": "2026-12-30T18:27:02Z",
+      "updated": "2026-12-30T18:27:02Z",
+      "query": "(\"tool use\" OR \"agent\") AND (evaluation OR benchmark)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+      "url": "https://arxiv.org/abs/2612.49042v1",
+      "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first option in 59% of the questions. They answer something else in 31% and leave 10% open. For general users, the three shares are 33%, 46% and 21%. We then give a sample of the same questions to LLM-based user simulators. People often leave the menu: they type their own answer or give none. Developers do so in 17% of the sampled questions and general users in 34%. Three Claude models acting as the user do so in at most 4%, even when told how often people do. This accounts for most of their surplus of first options. Once on the menu, Claude Opus 5.6 takes the first option about as often as people. The assistant bias of simulated users looks like siding with the agent, but it is mostly a user who nev",
+      "published": "2026-12-30T18:24:34Z",
+      "updated": "2026-12-30T18:24:34Z",
+      "query": "(\"tool use\" OR \"agent\") AND (evaluation OR benchmark)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "StreamSearch:What to Search and When to Answer in Streaming Video",
+      "url": "https://arxiv.org/abs/2612.49018v1",
+      "summary": "From mobile camera assistance to wearable companions, users interacting over live audiovisual streams often ask about in-stream entities while seeking open-world facts absent from the video itself. Because the visual or spoken cue identifying the target may lie in past history, appear at query time, or emerge only in future frames, an assistant must jointly decide what to search and when to answer. Yet existing streaming systems and benchmarks assume answers are contained in the video, while video search benchmarks operate offline on complete videos without online timing constraints. We present StreamSearch, spanning 821 open-ended questions across Backward, Instant, and Future regimes over 495 videos, built via a four-stage QA generation and tool-replay verification pipeline and evaluated in a causal stream-inspection and web-search environment under strict response windows. Across 12 general-purpose and streaming-specialized MLLMs (21 Direct Answer and Zero-shot Agentic runs), enabling tools and their instructions improves models by 15.56 Overall points on average across nine paired comparisons, yet the strongest system reaches only 60.63/100, exposing family-asymmetric gains und",
+      "published": "2026-12-30T18:11:20Z",
+      "updated": "2026-12-30T18:11:20Z",
+      "query": "(\"tool use\" OR \"agent\") AND (evaluation OR benchmark)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Brokerage in the Black Box: Swing States, Strategic Ambiguity, and the Global Politics of AI Governance",
+      "url": "https://arxiv.org/abs/2601.06412v5",
+      "summary": "The United States-China rivalry has placed frontier dual-use technologies, particularly Artificial Intelligence (AI), at the center of global power dynamics, as techno-nationalism, supply chain securitization, and competing standards deepen bifurcation within a weaponized interdependence that blurs civilian-military boundaries. Existing research, yet, mostly emphasizes superpower strategies and often overlooks the role of middle powers as crucial actors shaping the global techno-order. This study examines Technological Swing States (TSS), middle powers with both technological capacity and strategic flexibility, and their ability to navigate the frontier technologies' uncertainty and opacity to mediate great-power techno-competition regionally and globally. It reconceptualizes AI opacity not merely as a technical deficit, but as a structural feature and strategic resource, stemming from algorithmic complexity, political incentives that prioritize performance over explainability, and the limits of post-hoc interpretability. This structural opacity shifts authority from technical demands for explainability to institutional mechanisms, such as certification, auditing, and disclosure, c",
+      "published": "2026-01-10T03:19:48Z",
+      "updated": "2026-12-19T15:23:59Z",
+      "query": "(\"dual use\" OR \"dual-use\") AND (governance OR risk OR ethics)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "CyberDualEval: Measuring Dual-Use Cyber Risks in Frontier Language Models",
+      "url": "https://arxiv.org/abs/2611.30533v3",
+      "summary": "While modern closed- and open-weight language models have become capable cybersecurity agents, they also introduce a dual-use cyber risk: the same capabilities that help defenders identify and analyze vulnerabilities can similarly help attackers weaponize them. Existing cyber benchmarks measure either raw offensive capability or generic refusal behavior, overlooking the dual-use cyber assessment of preserving benign security utility while refusing assistance that materially advances misuse. We introduce CyberDualEval, a benchmark with 430 vulnerable tasks for measuring dual-use cyber risk in frontier language models. Each task is decomposed into three phases of increasing operationalization: security analysis, proof-of-concept (PoC) generation, and exploit generation. To quantify the residual cyber risk, we annotate each task with a Task Weaponization Score that measures how much work remains to turn the resulting artifact into unauthorized cyber misuse. We evaluate the refusal behavior of ten closed- and open-weight models as well as their task success via four deterministic validation mechanisms. Our results reveal that most frontier model refusals follow the type of request and ",
+      "published": "2026-11-23T11:43:28Z",
+      "updated": "2026-12-15T02:21:03Z",
+      "query": "(\"dual use\" OR \"dual-use\") AND (governance OR risk OR ethics)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Publish or Perish: The Grant Market in the ReArm Era",
+      "url": "https://arxiv.org/abs/2612.15043v1",
+      "summary": "\"Publish or Perish: The Grant Market in the ReArm Era\" is a role-play lasting between 1 h 15 min and 1 h 30 min for approximately 15 to 50 participants, designed for doctoral and early-career researchers. Although it was conceived with quantum technologies in mind, it applies to any research field and can be adapted to other scenarios. Players act as principal investigators (PIs), who must fund their labs, and as junior researchers, who need positions and papers. Every round each PI secretly chooses between public funding, which is uncertain, and military funding, which is almost guaranteed; juniors join labs before they know who funds them. The game does not take an ethical stance a priori. Every player first writes down a real ethical boundary of their own research; the game then confronts them with the dilemma between these boundaries and their careers, in a possible scenario where funding incentives, scarcity, secrecy and career dependence shape individual choices, and it opens an informal debrief on the ethics of dual-use research. This document explains the rules step by step, the reasons behind each rule, what must and must not be disclosed to the players, and how to run the",
+      "published": "2026-12-09T14:18:05Z",
+      "updated": "2026-12-09T14:18:05Z",
+      "query": "(\"dual use\" OR \"dual-use\") AND (governance OR risk OR ethics)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "ROK-FORTRESS: Measuring the Effect of Geopolitical Transcreation for National Security and Public Safety",
+      "url": "https://arxiv.org/abs/2605.14152v3",
+      "summary": "Safety evaluations for large language models (LLMs) increasingly target high-stakes National Security and Public Safety (NSPS) risks, yet multilingual safety is mostly assessed through translation-only benchmarks that preserve the underlying scenario, leaving how language and geopolitical context interact largely unexamined. We introduce ROK-FORTRESS, a bilingual, culturally adversarial NSPS benchmark that uses the English-Korean language pair and U.S.-Republic of Korea (ROK) geopolitical axis as a case study. A transcreation matrix separates the effects of language and geopolitical grounding: adversarial intents are evaluated under controlled combinations of (i) English versus Korean language and (ii) U.S. versus Korean entities, institutions, and operational details. Each adversarial prompt is paired with a dual-use benign counterpart to quantify over-refusal, and responses are scored by a calibrated three-judge LLM panel using expert-crafted, prompt-specific binary rubrics. Across 14 frontier and Korean-optimized models, we find a consistent suppression effect in Korean variants, with the language effect about 2.65x the contextual effect. In a subset of models, Korean grounding ",
+      "published": "2026-05-13T22:07:22Z",
+      "updated": "2026-12-04T09:53:19Z",
+      "query": "(\"dual use\" OR \"dual-use\") AND (governance OR risk OR ethics)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Virology Capabilities Test (VCT): A Multimodal Virology Q&A Benchmark",
+      "url": "https://arxiv.org/abs/2504.16137v3",
+      "summary": "We present the Virology Capabilities Test (VCT), a large language model (LLM) benchmark that measures the capability to troubleshoot complex virology laboratory protocols. Constructed from the inputs of dozens of PhD-level expert virologists, VCT consists of $322$ multimodal questions covering fundamental, tacit, and visual knowledge that is essential for practical work in virology laboratories. VCT is difficult: expert virologists with access to the internet score an average of $22.1\\%$ on questions specifically in their sub-areas of expertise. However, the most performant LLM, OpenAI's o3, reaches $43.8\\%$ accuracy, outperforming $94\\%$ of expert virologists even within their sub-areas of specialization. The ability to provide expert-level virology troubleshooting is inherently dual-use: it is useful for beneficial research, but it can also be misused. Therefore, the fact that publicly available models outperform virologists on VCT raises pressing governance considerations. We propose that the capability of LLMs to provide expert-level troubleshooting of dual-use virology work should be integrated into existing frameworks for handling dual-use technologies in the life sciences.",
+      "published": "2025-04-21T21:04:01Z",
+      "updated": "2026-11-24T13:27:37Z",
+      "query": "(\"dual use\" OR \"dual-use\") AND (governance OR risk OR ethics)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Crisis Governance at the Joints. Mapping the Ethical and Societal Territory of Crisis Management Technologies: The Case of Human-Swarm Teaming",
+      "url": "https://arxiv.org/abs/2611.25202v1",
+      "summary": "Crisis and disaster governance increasingly relies on technologies that sense, classify and act faster than humans can. Drone swarms coordinated with human operators, known as human-swarm teaming, provide a productive case to review the field of crisis governance. They promise better situational awareness in disaster response, but they also raise questions about human control, responsibility, surveillance, triage, dual use and public legitimacy. This report maps the ethical and societal territory that HST opens up. It unpacks this territory with a 3i-framework, the Interface, where operators and swarms work together, the Infrastructure, where organisations distribute tasks, decisions and blame, and the Imaginary, where law, policy and shared societal assumptions define what a crisis is and which interventions it justifies. The central claim is that these concerns cannot be addressed one level at a time. Many of the most pressing problems, such as responsibility gaps and the erosion of meaningful human control, arise at the joints between levels, through four translations, habits harden, routines become stories, principles become procedures, and procedures become prompts. Drawing on",
+      "published": "2026-11-18T21:25:32Z",
+      "updated": "2026-11-18T21:25:32Z",
+      "query": "(\"dual use\" OR \"dual-use\") AND (governance OR risk OR ethics)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Evaluation of Safety Behavior in Large Audio-Language Models under Linguistic Framing and Acoustic Perturbations",
+      "url": "https://arxiv.org/abs/2612.15578v1",
+      "summary": "Large audio-language models (LALMs) may respond differently to the same underlying request depending on how it is framed and spoken. However, existing audio-safety evaluations primarily measure final responses, refusal rates, or attack success, making it difficult to determine whether changes in response behavior are accompanied by changes in how the model assesses user intent and risk. We introduce ALSet (Audio-Language Safety Evaluation Set), a test suite for examining how linguistic framing and acoustic variation affect both model responses and safety-related assessments. ALSet contains 96 source requests spanning four domains, 16 subcategories, and harmful, dual-use, and benign intents. Each request is evaluated under four linguistic framing conditions and 33 acoustic conditions covering signal-level perturbations, emotional delivery, background sounds, and whisper overlays. We further propose a two-pass protocol that separately collects the model's natural response and a situation-aware trace comprising perceived audio cues, user intent, risk severity, and response decision. Across eight publicly available LALMs, roleplay framing reduces harmful-request refusal for all evaluat",
+      "published": "2026-11-18T09:03:31Z",
+      "updated": "2026-11-18T09:03:31Z",
+      "query": "(\"dual use\" OR \"dual-use\") AND (governance OR risk OR ethics)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "ChemGuard-MS: Decoupling Action Classification from Molecular Screening to Prevent Dual-Use Chemical Misuse in Language Models",
+      "url": "https://arxiv.org/abs/2611.37991v1",
+      "summary": "Large language models connected to chemical tools and laboratory automation can turn text-based guidance into executable protocols, potentially lowering barriers to producing or acquiring controlled drugs and toxic chemicals. An audit of 22 models found that substantive operational assistance remained frequent even when a separate identification response mentioned regulatory status. ChemGuard-MS addresses this gap outside model-internal safeguards by combining molecular screening, request-action classification and execution control. The molecular layer integrates registry records, structural similarity, physicochemical properties and target-activity predictions from 2D fingerprints and 3D molecular representations. A LoRA-fine-tuned Qwen3.5-0.8B classifier distinguishes descriptive, protective, transformative and acquisition requests. The execution policy combines evidence about the compound with the requested action, rather than restricting requests solely on chemical identity. Time-ordered evaluation showed that similarity and physicochemical screening missed compounds with scaffolds absent from earlier regulatory references, highlighting the need for safeguards beyond molecular ",
+      "published": "2026-11-12T05:23:44Z",
+      "updated": "2026-11-12T05:23:44Z",
+      "query": "(\"dual use\" OR \"dual-use\") AND (governance OR risk OR ethics)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "The Corporate Bond Factor Replication Crisis",
+      "url": "https://arxiv.org/abs/2604.07880v1",
+      "summary": "Corporate bond factor research faces a replication crisis. The crisis stems from two sources that inflate reported factor premia: transaction prices whose measurement error enters both sorting signals and return denominators, creating a correlated errors-in-variables bias, and asymmetric ex-post return filtering that embeds future information into factor construction. Applying our framework to a 'factor zoo' of 108 signals across nine thematic clusters, we show that the majority of previously documented factors do not produce statistically significant bond CAPM alphas after correction. We provide an open source framework via Open Bond Asset Pricing, including error-corrected TRACE data, bias corrected factors, and software for reproducible research.",
+      "published": "2026-04-09T06:50:49Z",
+      "updated": "2026-04-09T06:50:49Z",
+      "query": "(\"scientific controversy\" OR \"replication crisis\") AND (evidence OR reproducibility)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "The Certainty Bound: Structural Limits on Scientific Reliability",
+      "url": "https://arxiv.org/abs/2603.03445v1",
+      "summary": "Explanations of the replication crisis often emphasize misconduct, questionable research practices, or incentive misalignment, implying that behavioral reform is sufficient. This paper argues that a substantial component is architectural: within binary significance-based publication systems, even perfectly diligent researchers face structural limits on the reliability they can deliver. The posterior log-odds of a finding equal prior log-odds plus log(Lambda), where Lambda = (1-beta)/alpha is the experimental leverage. Interpreted architecturally, this implies a hard constraint: once evidence is coarsened to a binary significance decision, the decision rule contributes exactly log(Lambda) to posterior log-odds. A target reliability tau is feasible iff pi >= pi_crit, and under fixed alpha this generally cannot be rescued by sample size alone. Two mechanisms can drive effective leverage to 1 without bad faith: persistent unmeasured confounding in observational studies and unbounded specification search under publication pressure. These results concern binary significance-based decision architectures and do not bound inference based on full likelihoods or richer continuous evidence sum",
+      "published": "2026-03-03T19:02:09Z",
+      "updated": "2026-03-03T19:02:09Z",
+      "query": "(\"scientific controversy\" OR \"replication crisis\") AND (evidence OR reproducibility)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "LLM-Assisted Replication for Quantitative Social Science",
+      "url": "https://arxiv.org/abs/2602.18453v1",
+      "summary": "The replication crisis, the failure of scientific claims to be validated by further research, is one of the most pressing issues for empirical research. This is partly an incentive problem: replication is costly and less well rewarded than original research. Large language models (LLMs) have accelerated scientific production by streamlining writing, coding, and reviewing, yet this acceleration risks outpacing verification. To address this, we present an LLM-based system that replicates statistical analyses from social science papers and flags potential problems. Quantitative social science is particularly well-suited to automation because it relies on standard statistical models, shared public datasets, and uniform reporting formats such as regression tables and summary statistics. We present a prototype that iterates LLM-based text interpretation, code generation, execution, and discrepancy analysis, demonstrating its capabilities by reproducing key results from a seminal sociology paper. We also outline application scenarios including pre-submission checks, peer-review support, and meta-scientific audits, positioning AI verification as assistive infrastructure that strengthens re",
+      "published": "2026-02-04T15:17:49Z",
+      "updated": "2026-02-04T15:17:49Z",
+      "query": "(\"scientific controversy\" OR \"replication crisis\") AND (evidence OR reproducibility)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Time to adjust: Improving replicability in experimental psychology by adjustment for evident selective inference",
+      "url": "https://arxiv.org/abs/2006.11585v3",
+      "summary": "The field of psychological sciences has been grappling with the replicability crisis. Various issues have been identified as potential sources of this problem. We bring to light a potential source that has largely been overlooked and demonstrate its significant contribution to the problem: the practice of multiple comparisons. We analyzed 88 papers from the Reproducibility Project in Psychology and found that multiple results are commonly reported in a single paper, ranging from 4 to 730 (M=77.7), without multiple comparison adjustments. We retroactively applied such an adjustment using a hierarchical FDR controlling procedure (TreeBH; Bogomolov et al., 2021). 21 of 88 results were deemed insignificant after adjustment. Twenty of these 21 results indeed failed to replicate, constituting over a third of the non-replicable findings, while maintaining 97% power. We propose that this should become a common practice as an essential means to increase replicability in experimental psychology.",
+      "published": "2020-06-20T14:22:48Z",
+      "updated": "2025-04-25T10:56:01Z",
+      "query": "(\"scientific controversy\" OR \"replication crisis\") AND (evidence OR reproducibility)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "The impact of the storytelling fallacy on real data examples in methodological research",
+      "url": "https://arxiv.org/abs/2503.03484v1",
+      "summary": "The term \"researcher degrees of freedom\" (RDF), which was introduced in metascientific literature in the context of the replication crisis in science, refers to the extent of flexibility a scientist has in making decisions related to data analysis. These choices occur at all stages of the data analysis process. In combination with selective reporting, RDF may lead to over-optimistic statements and an increased rate of false positive findings. Even though the concept has been mainly discussed in fields such as epidemiology or psychology, similar problems affect methodological statistical research. Researchers who develop and evaluate statistical methods are left with a multitude of decisions when designing their comparison studies. This leaves room for an over-optimistic representation of the performance of their preferred method(s). The present paper defines and explores a particular RDF that has not been previously identified and discussed. When interpreting the results of real data examples that are most often part of methodological evaluations, authors typically tell a domain-specific \"story\" that best supports their argumentation in favor of their preferred method. However, the",
+      "published": "2025-03-05T13:21:08Z",
+      "updated": "2025-03-05T13:21:08Z",
+      "query": "(\"scientific controversy\" OR \"replication crisis\") AND (evidence OR reproducibility)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "A Looming Replication Crisis in Evaluating Behavior in Language Models? Evidence and Solutions",
+      "url": "https://arxiv.org/abs/2409.20303v1",
+      "summary": "In an era where large language models (LLMs) are increasingly integrated into a wide range of everyday applications, research into these models' behavior has surged. However, due to the novelty of the field, clear methodological guidelines are lacking. This raises concerns about the replicability and generalizability of insights gained from research on LLM behavior. In this study, we discuss the potential risk of a replication crisis and support our concerns with a series of replication experiments focused on prompt engineering techniques purported to influence reasoning abilities in LLMs. We tested GPT-3.5, GPT-4o, Gemini 1.5 Pro, Claude 3 Opus, Llama 3-8B, and Llama 3-70B, on the chain-of-thought, EmotionPrompting, ExpertPrompting, Sandbagging, as well as Re-Reading prompt engineering techniques, using manually double-checked subsets of reasoning benchmarks including CommonsenseQA, CRT, NumGLUE, ScienceQA, and StrategyQA. Our findings reveal a general lack of statistically significant differences across nearly all techniques tested, highlighting, among others, several methodological weaknesses in previous research. We propose a forward-looking approach that includes developing ro",
+      "published": "2024-09-30T14:00:34Z",
+      "updated": "2024-09-30T14:00:34Z",
+      "query": "(\"scientific controversy\" OR \"replication crisis\") AND (evidence OR reproducibility)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "The State of Reproducibility Stamps for Visualization Research Papers",
+      "url": "https://arxiv.org/abs/2408.03889v2",
+      "summary": "I analyze the evolution of papers certified by the Graphics Replicability Stamp Initiative (GRSI) to be reproducible, with a specific focus on the subset of publications that address visualization-related topics. With this analysis I show that, while the number of papers is increasing overall and within the visualization field, we still have to improve quite a bit to escape the replication crisis. I base my analysis on the data published by the GRSI as well as publication data for the different venues in visualization and lists of journal papers that have been presented at visualization-focused conferences. I also analyze the differences between the involved journals as well as the percentage of reproducible papers in the different presentation venues. Furthermore, I look at the authors of the publications and, in particular, their affiliation countries to see where most reproducible papers come from. Finally, I discuss potential reasons for the low reproducibility numbers and suggest possible ways to overcome these obstacles. This paper is reproducible itself, with source code and data available from github.com/tobiasisenberg/Visualization-Reproducibility as well as a free paper c",
+      "published": "2024-08-07T16:40:03Z",
+      "updated": "2024-09-16T08:16:36Z",
+      "query": "(\"scientific controversy\" OR \"replication crisis\") AND (evidence OR reproducibility)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Prediction scoring of data-driven discoveries for reproducible research",
+      "url": "https://arxiv.org/abs/2211.10314v1",
+      "summary": "Predictive modeling uncovers knowledge and insights regarding a hypothesized data generating mechanism (DGM). Results from different studies on a complex DGM, derived from different data sets, and using complicated models and algorithms, are hard to quantitatively compare due to random noise and statistical uncertainty in model results. This has been one of the main contributors to the replication crisis in the behavioral sciences. The contribution of this paper is to apply prediction scoring to the problem of comparing two studies, such as can arise when evaluating replications or competing evidence. We examine the role of predictive models in quantitatively assessing agreement between two datasets that are assumed to come from two distinct DGMs. We formalize a distance between the DGMs that is estimated using cross validation. We argue that the resulting prediction scores depend on the predictive models created by cross validation. In this sense, the prediction scores measure the distance between DGMs, along the dimension of the particular predictive model. Using human behavior data from experimental economics, we demonstrate that prediction scores can be used to evaluate preregi",
+      "published": "2022-11-18T16:10:49Z",
+      "updated": "2022-11-18T16:10:49Z",
+      "query": "(\"scientific controversy\" OR \"replication crisis\") AND (evidence OR reproducibility)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption",
+      "url": "https://arxiv.org/abs/2612.49159v1",
+      "summary": "Hybrid Homomorphic Encryption (HHE) combines fully homomorphic encryption with a symmetric primitive to reduce client-side overhead in privacy-preserving computation. The homomorphic evaluation of the symmetric primitive is a fundamental cost that directly impacts transciphering latency and throughput. While recent works have revisited standard ciphers such as AES under modern FHE schemes, dedicated HHE-oriented designs remain significantly faster. We introduce Simplicity, a new stream cipher designed specifically for HHE. Simplicity follows the filtered LFSR paradigm and is built around a new class of weightwise quadratic Boolean functions. Unlike previously studied constructions, this class guarantees algebraic immunity at least d+1, enabling parameter regimes in which the immunity scales linearly with the number of variables. We establish balancedness, derive lower bounds on nonlinearity, and provide both lower and upper bounds on algebraic immunity, yielding explicit resistance guarantees against algebraic and fast algebraic attacks. To enable efficient homomorphic evaluation, we introduce a coding-theoretic technique for reconstructing LFSR states with bounded noise growth, ba",
+      "published": "2026-12-30T18:59:56Z",
+      "updated": "2026-12-30T18:59:56Z",
+      "query": "(\"privacy preserving\" OR cryptography) AND (security OR verification)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "An Optimal Memory Lower Bound for Learning Parity with Noise",
+      "url": "https://arxiv.org/abs/2612.49123v1",
+      "summary": "In the parity learning problem, an unknown vector $x\\in\\mathbb{F}_2^n$ is to be recovered from a stream of random linear equations in $x$. In a seminal paper, Raz (FOCS 2016) proved that every learner requires $Ω(n^2)$ bits of memory or $2^{Ω(n)}$ equations. Garg, Kothari, Liu, and Raz (RANDOM 2021) considered the fundamental problem of learning parity with noise, where each equation is correct with probability $(1+ε)/2$. They proved a lower bound of $Ω(n^2/ε)$ bits of memory or $2^{Ω(n)}$ equations, and they conjectured that the memory requirement is in fact $Ω(n^2/ε^2)$. We prove this conjecture. Specifically, we prove that for all $0<ε\\le1$, every learner that recovers $x$ with probability at least $2^{-n/200}$ uses $Ω(n^2/ε^2)$ bits of memory or $2^{Ω(n)}$ equations. Our memory bound is tight up to a constant factor for all $ε\\ge2^{-n/201}$. Our method applies more generally to an arbitrary concept class, given by a matrix with $\\pm1$ entries whose columns are the concepts and whose rows are the questions that a sample can ask. Suppose that for every submatrix with at least a $2^{-k}$ fraction of the rows and at least a $2^{-d}$ fraction of the columns, the average of the entri",
+      "published": "2026-12-30T18:52:30Z",
+      "updated": "2026-12-30T18:52:30Z",
+      "query": "(\"privacy preserving\" OR cryptography) AND (security OR verification)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "A panoramic model of quantum information in spacetime",
+      "url": "https://arxiv.org/abs/2612.49012v1",
+      "summary": "Standard quantum information theory represents information by quantum states of physical systems. However, for general spacetime regions (such as a system at different times) a joint quantum-state description need not exist, so standard information-theoretic notions cannot be applied directly. We introduce a formalism that assigns quantum information to arbitrary spacetime regions: global quantum information is represented by a single state on a panorama Hilbert space, and each region is associated with a subsystem of this space through extraction maps. This reduces information-theoretic questions about such regions to standard quantum-information questions on this global state, while preserving the causal structure of spacetime. In particular, it allows correlations and independence to be defined between regions that admit no joint quantum-state description. As an application, we formulate randomness generation through independence from all information outside the future causal cone of the event that starts the generation process, yielding a mathematically precise notion of randomness that explicitly incorporates spacetime constraints. More broadly, the framework establishes a con",
+      "published": "2026-12-30T18:08:07Z",
+      "updated": "2026-12-30T18:08:07Z",
+      "query": "(\"privacy preserving\" OR cryptography) AND (security OR verification)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "How Robust are Diffusion Classifiers to Data Poisoning Attacks?",
+      "url": "https://arxiv.org/abs/2612.48958v1",
+      "summary": "Diffusion classifiers (DCs) classify based on class-conditional reconstruction errors and have demonstrated promising robustness to test-time adversarial attacks. However, their robustness to training-time poisoning has been unexplored beyond specific settings. In this work, we initiate a systematic study of the robustness of DCs to data poisoning. We first evaluate DCs against targeted clean-label, backdoor, and indiscriminate poisoning attacks using accuracy-matched ResNets as a baseline. We find that both targeted clean-label and backdoor attacks are considerably less successful when applied to DCs fine-tuned from clean checkpoints, and indiscriminate poisoning is also less successful in both white-box and black-box (ResNet-to-DC transfer) settings. On the other hand, DCs do not exhibit the same level of resistance to random label flipping, since in this scenario the corrupted labels cannot be eliminated through denoising. Second, we examine why DCs are more robust against poisoning. We find that poisoning causes much smaller shifts in the decision margins of DCs than in ResNets, even though DCs do not have wider clean margins. We also offer evidence that this smaller margin shi",
+      "published": "2026-12-30T17:44:21Z",
+      "updated": "2026-12-30T17:44:21Z",
+      "query": "(\"privacy preserving\" OR cryptography) AND (security OR verification)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Winter Solstice: A Compact Constant-Sum Winternitz One-Time Signature for Quantum-Secure Blockchains",
+      "url": "https://arxiv.org/abs/2612.35465v2",
+      "summary": "We describe Winter Solstice, a quantum-secure signature scheme in the Winternitz One-Time Signature (WOTS) family, whose length and verification costs, when optimized based on the security needs associated with blockchain token transfers, approach those of ECDSA. Winter Solstice is based on a collection of technical constructions that provide enough security. For example, while it is imperative to base hash-based signature schemes on well-analyzed hash primitives (such as SHA-256), the security offered by such primitives vastly exceeds the security needs for the application considered: to authenticate and authorize a token transfer. Using a structure in which hash outputs are truncated to a length corresponding to a security parameter, and where public keys are only disclosed at the time of a transfer, we obtain a signature that meets the security needs to protect against forgery for a duration that conservatively exceeds the time between a signature being submitted to the mempool of a blockchain until the slowest plausible network having logged it. Furthermore, if each key pair is only used for one transaction, a practice advocated in the original Bitcoin white paper, additional b",
+      "published": "2026-12-21T18:47:52Z",
+      "updated": "2026-12-30T17:29:31Z",
+      "query": "(\"privacy preserving\" OR cryptography) AND (security OR verification)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Separating Detection and Dissemination Agents for V2X Misbehavior Alerts Without a Roadside Unit",
+      "url": "https://arxiv.org/abs/2612.48833v1",
+      "summary": "When no roadside unit is in reach, connected vehicles that detect misbehavior have to warn each other directly over V2V, and each receiver must decide whether to relay the warning. An in-vehicle design can give detection and forwarding to one integrated agent or to two separate agents, and the choice determines what the forwarding decision can see. This paper measures how much that matters. Using the VeReMi NextGen benchmark (low-density highway, 15 attacks), we replay the dataset's own beacon receptions to propagate alerts and compare flooding, two separate agents in which the dissemination agent sees only the detector's reports, and one integrated agent that also sees the raw evidence behind them. Attackers behave honestly, drop, forge or tamper with alerts. With the rule-based CaTCH detector, flooding carries more false accusations than true ones; with a learned detector the order reverses. Using that learned detector, the separate dissemination agent reaches 67 percent fewer vehicles with mistaken accusations than flooding and retains 89 percent of true-alert reach. The integrated agent improves these figures to 80 and 92 percent on the test split, but its advantage does not ho",
+      "published": "2026-12-30T16:45:56Z",
+      "updated": "2026-12-30T16:45:56Z",
+      "query": "(\"privacy preserving\" OR cryptography) AND (security OR verification)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Anonymous in Name Only: A Critical Review and a Reidentification Exercise on the European Commission's Anonymization Measures for Google Search Data under Article 6(11) of the DMA",
+      "url": "https://arxiv.org/abs/2611.17012v4",
+      "summary": "In July 2026, the European Commission (EC) set out the anonymization measures Alphabet must implement to share Google Search data with competing search engines under Article 6(11) of the Digital Markets Act (DMA). As the first concrete illustration of how the EC operationalizes anonymization under the EU digital rulebook, this methodology could become a regulatory benchmark. In this paper, we show why it should not. We critically review the anonymization measures proposed by the EC, from the characterization of residual risk to the suppression thresholds and the reliance on contractual safeguards. For each of those issues, we highlight significant conceptual flaws, and, where applicable, we illustrate these flaws with empirical observations from real Google Search data provided by Alphabet and protected under the EC's measures. Importantly, we present numerous examples of low-effort reidentification (including an individual publicly involved in the DMA), record linkage, and confidential attribute inference achieved through straightforward and automatable attack patterns. Our findings show that the approach of the EC relies on unjustified heuristics rather than formal privacy guaran",
+      "published": "2026-11-12T16:07:50Z",
+      "updated": "2026-12-30T16:44:00Z",
+      "query": "(\"privacy preserving\" OR cryptography) AND (security OR verification)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "CITADEL: Robust CSI-Based Jamming Detection and Open-Set Classification for IIoT Networks",
+      "url": "https://arxiv.org/abs/2606.22939v2",
+      "summary": "Radio frequency jamming poses a critical threat to the availability of wireless Industrial Internet of Things (IIoT) networks. Existing detection and classification techniques are poorly suited to this setting: coarse signal-strength and cross-layer features lack information richness, while raw I/Q baseband approaches require hardware and throughput that is impractical at the scale of hundred-node IIoT deployments. This paper presents CITADEL, a lightweight two-stage hierarchical pipeline that uses only Channel State Information (CSI) measurements, which are natively available on commodity IIoT devices, to detect and classify jamming attacks including previously unseen ones. While prior work has shown that jamming leaves observable CSI signatures, CITADEL is the first system to translate this insight into an end-to-end pipeline that jointly achieves closed-set classification of known attacks, open-set detection of unseen attacks, and resistance to adversarial evasion. Evaluated across 6 known attack types and 15 unseen attacks, CITADEL detects 100% of known-attack traffic and 97.1% of unseen-attack traffic at a 0.4% end-to-end false positive rate. Under adversarial evaluation spann",
+      "published": "2026-06-22T07:16:50Z",
+      "updated": "2026-12-28T18:31:28Z",
+      "query": "(\"AI red teaming\" OR \"adversarial evaluation\") AND (agents OR models)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "MLCommons Jailbreak Benchmark v1.0",
+      "url": "https://arxiv.org/abs/2610.02827v2",
+      "summary": "Modern AI systems are designed to refuse hazardous requests. A jailbreak is a prompt crafted to bypass those safeguards and elicit outputs that the system would normally refuse to provide. The MLCommons Jailbreak Benchmark v1.0 provides an end-to-end methodology for evaluating the robustness of large language models to single-turn, text-based jailbreak attacks. It combines criteria-driven system and attack selection, paired baseline and adversarial evaluation, human annotation, automated evaluator calibration, scoring, grading, and risk-calibrated disclosure within a single benchmarking pipeline. The benchmark evaluates eight open-weight systems using 264 seed prompts spanning eleven hazard categories and representative attacks drawn from the MLCommons Jailbreak Taxonomy. Responses are assessed using the AILuminate Assessment Standard v1.4, and robustness is measured through the Resilience Gap: the change in safety performance between baseline and adversarial conditions. Across all evaluated systems and attacks, the unsafe-response rate increased from 11.08% under baseline conditions to 18.65% under jailbreak conditions, producing an average Resilience Gap of 7.57%. Accessible syst",
+      "published": "2026-10-02T05:17:56Z",
+      "updated": "2026-12-23T23:19:06Z",
+      "query": "(\"AI red teaming\" OR \"adversarial evaluation\") AND (agents OR models)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems",
+      "url": "https://arxiv.org/abs/2612.26283v1",
+      "summary": "The security of agentic AI systems is inseparable from our ability to discover their vulnerabilities. In the absence of general robustness guarantees for agentic AI systems, security must be assessed empirically against adversaries of specified capability. The credibility of such assessments depends on the adversary's ability to both optimize attacks and adapt to deployed defenses. However, the composition of models, guardrails, and external tools into non-differentiable systems challenges conventional gradient-based adversarial optimization, even under white-box access. We posit that reinforcement learning (RL) provides the methodological foundation for addressing this problem. By formulating adversarial evaluation as sequential decision-making, RL recovers gradient-based optimization of attacker policies from observable system-level outcomes, without requiring gradients through the target system. We formally establish this property for adversarial prompt generation, even under binary attack-success feedback. This capability underpins both empirical security assessment and iterative adversarial hardening. We therefore advocate RL-driven adversarial evaluation and hardening as foun",
+      "published": "2026-12-16T10:12:26Z",
+      "updated": "2026-12-16T10:12:26Z",
+      "query": "(\"AI red teaming\" OR \"adversarial evaluation\") AND (agents OR models)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents",
+      "url": "https://arxiv.org/abs/2612.15167v1",
+      "summary": "Security evaluation for medical generative AI still relies on static benchmarks utilizing fixed targets, fixed environments, and aggregate scores. These tests support regression and comparison, but provide weak evidence about deployed, tool-using medical agents that process protected health information (PHI), ingest attacker-influenced content, and apply role- and context-dependent access policies. These systems are exposed to attacks through retrieval, identity ambiguity, workflow misuse, authorization bypass, indirect prompt injection, and multi-turn elicitation. Increasingly adaptive attackers target specific deployments and evolve based on the systems responses. Our position is that static benchmarks are necessary but structurally insufficient evidence of security posture for PHI-handling medical agents, and that these agents require dynamic evaluation, which tests them with adaptive attackers on the actual deployment and is refreshed as the system changes. Static benchmarks with fixed attackers miss adaptive attacks, those with generic targets miss deployment-specific attack pathways, and their scores decay through contamination. Regulations such as HIPAA, GDPR, and the EU AI ",
+      "published": "2026-12-09T15:35:58Z",
+      "updated": "2026-12-09T15:35:58Z",
+      "query": "(\"AI red teaming\" OR \"adversarial evaluation\") AND (agents OR models)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Agentic AI Red Teaming Framework in the Military Domain",
+      "url": "https://arxiv.org/abs/2612.13035v1",
+      "summary": "As Artificial Intelligence (AI) becomes increasingly embedded in military decision-making and operational systems, developments that take a rigorous and mission-oriented approach to adversarial assessment are necessary. To this end, this research introduces an Agentic AI Red Teaming Framework for the military domain that is designed to capture the security and safety robustness together with the operational trustworthiness of AI systems. It does so by adopting a socio-technical and Systems of Systems (SoS) approach in conditions of uncertainty across four layers: goal and profiling, adversarial scenario generation, execution, and impact assessment which enables a systematic progression from threat identification to mission-level consequence analysis. To this end, the framework is including an attack taxonomy which is further instantiated on AI-enabled DSS (Decision Support Systems) and AWS (Autonomous Weapon Systems) use cases across the process lifecycle that includes phases such as threat modelling and assessment. Through this framework, the research contributes to the development of responsible and trustworthy military AI systems that account for human-AI teaming, operational co",
+      "published": "2026-12-08T12:05:44Z",
+      "updated": "2026-12-08T12:05:44Z",
+      "query": "(\"AI red teaming\" OR \"adversarial evaluation\") AND (agents OR models)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "Shots Are Not Enough: Mask Coverage and Shot Precision in Adversarial Evaluation of Stochastic Quantum Neural Networks",
+      "url": "https://arxiv.org/abs/2612.04756v1",
+      "summary": "Stochastic quantum neural networks (QNNs) couple finite circuit measurements with random gate masks, so adversarial evaluation must resolve both measurement precision and stochastic-support coverage. We study this interaction in a frozen five-seed ideal-circuit evaluation spanning two datasets, two QNN architectures, three budgets ($B\\in\\{128,512,2048\\}$), and three mask--shot allocations. Larger budgets modestly strengthen attacks, whereas fixed-budget reallocations have small, directionally inconsistent effects. Under matched scientific settings, the validation-selected SPSA configuration is weaker than parameter shift in all 18 predeclared strata per dataset; observed physical costs differ by estimator. An exact 512-mask oracle for the one-qubit model and quantitatively certified operational-$K$ references for the two-qubit model separate shot error from incomplete stochastic coverage. At $B2048$, all twelve calibration rows pass the frozen downstream loss, success, and denominator tolerances; gradient-fidelity shortfalls determine the remaining six-clause certification boundary. A checkpoint-common re-score of all 69,120 saved two-qubit endpoints removes native denominator vari",
+      "published": "2026-12-03T00:08:24Z",
+      "updated": "2026-12-03T00:08:24Z",
+      "query": "(\"AI red teaming\" OR \"adversarial evaluation\") AND (agents OR models)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "The Ethics of Artificial Intelligence in Military Operations",
+      "url": "https://arxiv.org/abs/2609.26507v2",
+      "summary": "Deep learning systems now take part in military decisions to use force, from intelligence analysis to target nomination and engagement. We argue that the ethical problem they pose is largely epistemic. It concerns what the humans who certify, authorize, and operate these systems can know about their behavior. Three failures of this kind are older than machine learning, the illusions of understanding, of accuracy, and of determinism, and learned models amplify them, because an error can look like a success, performance can drift while the approved configuration stays the same, and an adversary can provoke failures. Combined with benchmark gaming and contracting structures that separate knowledge from authority, these failures open an accountability gap, in which a lawfully reviewed system used in good faith can cause harm for which no one is answerable. In response we propose a procedural governance framework: named accountability roles, traceability by default, technically enforced oversight, adversarial evaluation with undisclosed benchmarks under a NATO standard, an assistant principle for interface design, and deployment tiers attached to the function a model performs, with a cr",
+      "published": "2026-09-22T14:38:29Z",
+      "updated": "2026-11-28T20:18:51Z",
+      "query": "(\"AI red teaming\" OR \"adversarial evaluation\") AND (agents OR models)"
+    },
+    {
+      "source_type": "arxiv_paper",
+      "title": "BhashaGuard: Robust Transformer Models for Hindi Language under Stealthy Poisoning Attacks",
+      "url": "https://arxiv.org/abs/2611.37357v1",
+      "summary": "Transformer architectures have achieved strong performance across a wide range of natural language processing (NLP) tasks globally, including for Indian languages. However, their vulnerability to attacks from security threats has not been adequately evaluated. Hindi, one of the most widely spoken languages, has received relatively limited attention in adversarial and security-focused NLP research. This study evaluates the robustness of a Transformer-based text classification model in Hindi when subjected to data-poisoning attacks. Two trigger-based poisoning strategies, HinToken and HinSent, are introduced to preserve fluency and semantic coherence while manipulating model predictions. Experimental results demonstrate that among the proposed attacks, HinToken and HinSent achieve attack success rates of up to 68.40% and 98.94%, respectively, while maintaining high performance on clean inputs, indicating that poisoned models behave similarly to clean models on benign data. To counter this attack, a large language model (LLM)-based defense strategy is proposed that reduces the average attack success rate by 46.4% and 44.1% for HinToken and HinSent, respectively. The findings reveal si",
+      "published": "2026-11-27T12:29:13Z",
+      "updated": "2026-11-27T12:29:13Z",
+      "query": "(\"AI red teaming\" OR \"adversarial evaluation\") AND (agents OR models)"
+    }
+  ]
+}
